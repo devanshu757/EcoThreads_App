@@ -1,0 +1,48 @@
+################################
+# Maven / Java
+################################
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+################################
+# Frontend – Node / React
+################################
+node_modules/
+build/
+dist/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+################################
+# OS Files
+################################
+.DS_Store
+Thumbs.db
+
+################################
+# Git line endings Windows
+################################
+* text=auto
