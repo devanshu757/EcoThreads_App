@@ -15,6 +15,12 @@ public class InMemoryRepo {
  public static Map<String, UserProfile> profiles
    = new ConcurrentHashMap<>();
 
+ public static Map<String, SwapRequest> swaps
+   = new ConcurrentHashMap<>();
+
+ public static Map<String, DonationPickup> pickups
+   = new ConcurrentHashMap<>();
+
  public static String nextId() {
    return UUID.randomUUID().toString();
  }

@@ -1,9 +1,10 @@
-package com.ecothtthreads.service;
+package com.ecoththreads.service;
 
-import com.ecothtthreads.model.GarmentItem;
-import com.ecothtthreads.repository.InMemoryRepo;
+import com.ecoththreads.model.GarmentItem;
+import com.ecoththreads.repository.InMemoryRepo;
 import org.springframework.stereotype.Service;
 
+import java.util.Collection;
 import java.util.Map;
 
 @Service
@@ -20,5 +21,9 @@ public class ItemService {
 
     public GarmentItem find(String id) {
         return InMemoryRepo.items.get(id);
+    }
+
+    public Collection<GarmentItem> allList() {
+        return InMemoryRepo.items.values();
     }
 }

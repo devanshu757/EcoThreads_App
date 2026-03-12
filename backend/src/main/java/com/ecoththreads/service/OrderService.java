@@ -1,7 +1,7 @@
-package com.ecothtthreads.service;
+package com.ecoththreads.service;
 
-import com.ecothtthreads.model.OMSOrder;
-import com.ecothtthreads.repository.InMemoryRepo;
+import com.ecoththreads.model.OMSOrder;
+import com.ecoththreads.repository.InMemoryRepo;
 import org.springframework.stereotype.Service;
 
 import java.util.Map;

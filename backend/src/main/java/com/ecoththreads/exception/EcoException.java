@@ -1,4 +1,4 @@
-package com.ecothtthreads.exception;
+package com.ecoththreads.exception;
 
 public class EcoException extends RuntimeException {
 

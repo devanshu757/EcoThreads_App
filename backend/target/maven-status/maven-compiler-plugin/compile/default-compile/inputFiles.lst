@@ -10,6 +10,7 @@ E:\EcoThreads\backend\src\main\java\com\ecoththreads\exception\EcoException.java
 E:\EcoThreads\backend\src\main\java\com\ecoththreads\model\OMSOrder.java
 E:\EcoThreads\backend\src\main\java\com\ecoththreads\controller\SwapController.java
 E:\EcoThreads\backend\src\main\java\com\ecoththreads\service\ItemService.java
+E:\EcoThreads\backend\src\main\java\com\ecoththreads\config\CorsConfig.java
 E:\EcoThreads\backend\src\main\java\com\ecoththreads\repository\InMemoryRepo.java
 E:\EcoThreads\backend\src\main\java\com\ecoththreads\service\ProfileService.java
 E:\EcoThreads\backend\src\main\java\com\ecoththreads\model\DonationPickup.java

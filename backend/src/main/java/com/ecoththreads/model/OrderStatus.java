@@ -1,4 +1,4 @@
-package com.ecothtthreads.model;
+package com.ecoththreads.model;
 
 public enum OrderStatus {
     CREATED,

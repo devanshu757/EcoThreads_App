@@ -1,8 +1,8 @@
-package com.ecothtthreads.service;
+package com.ecoththreads.service;
 
-import com.ecothtthreads.model.DonationPickup;
-import com.ecothtthreads.model.GarmentItem;
-import com.ecothtthreads.repository.InMemoryRepo;
+import com.ecoththreads.model.DonationPickup;
+import com.ecoththreads.model.GarmentItem;
+import com.ecoththreads.repository.InMemoryRepo;
 
 import org.springframework.stereotype.Service;
 import java.util.Map;
@@ -19,14 +19,14 @@ public class DonationService {
           InMemoryRepo.items.get(itemId);
 
         if (i == null)
-          throw new IllegalStateException(
-            "Item not found");
+          throw new IllegalStateException("Item not found");
 
         DonationPickup p =
           new DonationPickup(
             InMemoryRepo.nextId(),
             itemId,
-            ownerId
+            ownerId,
+            ngo
           );
 
         i.markDonated();

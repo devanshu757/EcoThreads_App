@@ -1,7 +1,8 @@
-package com.ecothtthreads.service;
+package com.ecoththreads.service;
 
-import com.ecothtthreads.model.SwapRequest;
-import com.ecothtthreads.repository.InMemoryRepo;
+import com.ecoththreads.model.GarmentItem;
+import com.ecoththreads.model.SwapRequest;
+import com.ecoththreads.repository.InMemoryRepo;
 import org.springframework.stereotype.Service;
 
 import java.util.Map;

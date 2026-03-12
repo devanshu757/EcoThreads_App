@@ -1,27 +1,34 @@
-package com.ecothtthreads.controller;
+package com.ecoththreads.controller;
+
+import com.ecoththreads.model.DonationPickup;
+import com.ecoththreads.repository.InMemoryRepo;
+import com.ecoththreads.service.DonationService;
 
 import org.springframework.web.bind.annotation.*;
+import java.util.Collection;
 
-import com.ecothtthreads.model.DonationPickup;
-import com.ecothtthreads.repository.InMemoryRepo;
-
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/donation")
 public class DonationController {
+
+  private final DonationService donationService;
+
+  public DonationController(DonationService donationService) {
+    this.donationService = donationService;
+  }
 
   @PostMapping("/schedule")
   public DonationPickup schedule(
      @RequestParam String itemId,
      @RequestParam String ngo,
-     @RequestParam String ownerId){
+     @RequestParam String ownerId) {
 
-     DonationPickup p =
-       new DonationPickup(InMemoryRepo.nextId(),
-                          itemId,
-                          ownerId);
-
-     InMemoryRepo.pickups.put(p.getId(),p);
-     return p;
+     return donationService.schedule(itemId, ngo, ownerId);
   }
 
+  @GetMapping("/all")
+  public Collection<DonationPickup> all() {
+    return InMemoryRepo.pickups.values();
+  }
 }

@@ -1,4 +1,4 @@
-package com.ecothtthreads.exception;
+package com.ecoththreads.exception;
 
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.*;
@@ -7,9 +7,7 @@ import org.springframework.http.*;
 public class GlobalHandler {
 
  @ExceptionHandler(Exception.class)
- public ResponseEntity<String> handle(
-     Exception e) {
-
+ public ResponseEntity<String> handle(Exception e) {
    return new ResponseEntity<>(
      e.getMessage(),
      HttpStatus.BAD_REQUEST
